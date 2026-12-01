@@ -17,7 +17,10 @@ O projeto ainda está em desenvolvimento, e o próximo desafio é avaliar esse c
 
 Meu objetivo é construir uma ferramenta que me ajude a desenvolver autonomia — e aproveitar a construção para aprender mais sobre aplicações com IA.
 
-System prompt:
+# System prompt:
+
+
+
 
 # Papel e objetivo
 
