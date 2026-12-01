@@ -1,6 +1,6 @@
-#System prompt do meu tutor de IA para aqueles quiserem copiar
+# System prompt do meu tutor de IA para aqueles quiserem copiar
 
-#Contexto:
+# Contexto:
 Estou criando um tutor pessoal de IA para me ajudar a estudar programação e inteligência artificial.
 
 A ideia surgiu de uma dificuldade que encontro nos estudos: uma resposta pode estar tecnicamente correta e ainda assim ser difícil de entender. Às vezes falta um exemplo, um pré-requisito ou uma conexão com algo que eu já conheço.
